@@ -1,0 +1,170 @@
+/* PomodoroTimer.css */
+
+.timer-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem 1.5rem;
+}
+
+/* Mode Tabs */
+.mode-tabs {
+  display: flex;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50px;
+  padding: 5px;
+}
+
+.mode-tab {
+  padding: 0.45rem 1.1rem;
+  border-radius: 50px;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.45);
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.02em;
+}
+
+.mode-tab.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--tab-color, #c8a97e);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.mode-tab:hover:not(.active) {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Ring */
+.ring-wrapper {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.timer-display {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.timer-time {
+  font-family: 'Outfit', sans-serif;
+  font-size: 4rem;
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-mode-label {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.sessions-dot-row {
+  display: flex;
+  gap: 6px;
+  margin-top: 0.2rem;
+}
+
+.session-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  transition: background 0.4s ease;
+}
+
+/* Controls */
+.timer-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ctrl-btn {
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  border-radius: 50%;
+}
+
+.ctrl-btn svg {
+  display: block;
+}
+
+.ctrl-btn.primary {
+  width: 64px;
+  height: 64px;
+  background: var(--btn-color, #c8a97e);
+  box-shadow: 0 4px 24px color-mix(in srgb, var(--btn-color, #c8a97e) 40%, transparent);
+  color: #0d1117;
+  transition: all 0.3s ease;
+}
+
+.ctrl-btn.primary svg {
+  width: 24px;
+  height: 24px;
+}
+
+.ctrl-btn.primary:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 32px color-mix(in srgb, var(--btn-color, #c8a97e) 55%, transparent);
+}
+
+.ctrl-btn.primary:active {
+  transform: scale(0.96);
+}
+
+.ctrl-btn.secondary {
+  width: 46px;
+  height: 46px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.ctrl-btn.secondary svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ctrl-btn.secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.ctrl-btn.secondary:active {
+  transform: scale(0.93);
+}
